@@ -22,9 +22,9 @@ Starting with **v2.4.0**, each [release](https://github.com/VectorSophie/a3v-rel
 
 | Platform | Artifact |
 |---|---|
-| Windows x86_64 | `.msi` installer (options page, silent install via `msiexec /qn`) and `a3v-installer.ps1` |
+| Windows x86_64 | `.msi` installer with the command line and, from 2.5.0, the desktop app (options page, silent install via `msiexec /qn`), and `a3v-installer.ps1` (command line only) |
 | macOS (Apple silicon + Intel) | `.pkg` installer and `a3v-installer.sh` |
-| Linux x86_64 | `.deb`, `.rpm` and `a3v-installer.sh` |
+| Linux x86_64 | `.deb`, `.rpm` and `a3v-installer.sh`; from 2.5.0 the desktop app is a separate `a3v-desktop` `.deb`/`.rpm` |
 | All | Plain archives and `sha256.sum` |
 
 Without admin rights, from a terminal:
@@ -41,7 +41,7 @@ curl --proto '=https' --tlsv1.2 -LsSf https://github.com/VectorSophie/a3v-releas
 
 After installing, run `a3v setup` to configure A3V (the MSI and pkg run it for you), and `a3v demo` to try it.
 
-Release builds are not yet code-signed, so Windows SmartScreen and macOS Gatekeeper will warn before the first run. The MSI installs machine-wide and asks for administrator approval.
+Release builds are not yet code-signed, so Windows SmartScreen and macOS Gatekeeper will warn before the first run. On Windows, choose *More info*, check that the publisher reads *Unknown publisher* and the file matches its published SHA-256 (below), then *Run anyway*. On macOS, open the `.pkg` from Finder with Control-click, *Open*. The MSI installs machine-wide and asks for administrator approval.
 
 ## Verify
 
