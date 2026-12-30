@@ -23,9 +23,9 @@ Starting with **v2.4.0**, each [release](https://github.com/VectorSophie/a3v-rel
 | Platform | Artifact |
 |---|---|
 | Windows x86_64 | `.msi` installer with the command line and, from 2.5.0, the desktop app (options page, silent install via `msiexec /qn`), and `a3v-installer.ps1` (command line only) |
-| macOS (Apple silicon + Intel) | `.pkg` installer and `a3v-installer.sh` |
+| macOS (Apple silicon + Intel) | `.pkg` installer and `a3v-installer.sh` up to 2.4.1. 2.5.0 has no macOS build: use 2.4.1, or build from source |
 | Linux x86_64 | `.deb`, `.rpm` and `a3v-installer.sh`; from 2.5.0 the desktop app is a separate `a3v-desktop` `.deb`/`.rpm` |
-| All | Plain archives and `sha256.sum` |
+| All | Plain archives, `sha256.sum`, and from 2.5.0 a signed `SHA256SUMS` listing every file |
 
 Without admin rights, from a terminal:
 
