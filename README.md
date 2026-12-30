@@ -52,6 +52,13 @@ sha256sum -c sha256.sum --ignore-missing                  # archives, MSI
 sha256sum -c a3v_<version>-1_amd64.deb.sha256              # a single package
 ```
 
+From 2.5.0, `SHA256SUMS` lists every file of a release and `SHA256SUMS.minisig` signs it with the key that `a3v update` checks. With [minisign](https://jedisct1.github.io/minisign/):
+
+```bash
+minisign -Vm SHA256SUMS -P RWT+M0xo6DGGSh4Tpd2arkWf03mJT3mbalkH0djnFYt2qjTrMbokFWFH   # trusted comment: a3v v<version>
+sha256sum -c SHA256SUMS --ignore-missing
+```
+
 ```powershell
 # Windows: compare with the matching .sha256 file
 (Get-FileHash a3v-x86_64-pc-windows-msvc.msi -Algorithm SHA256).Hash.ToLower()

@@ -23,7 +23,7 @@ release notes unless you ask us not to.
   the policy and evidence handling behind it.
 - The dashboard (`a3v dashboard`) and the desktop app (`a3v-desktop`).
 - The installers (MSI, macOS pkg, deb, rpm, and the shell and PowerShell install scripts) and `a3v update`.
-- Release signing: `SHA256SUMS`, its minisign and Sigstore signatures, and the key pinned in the binary. How to
+- Release signing: `SHA256SUMS`, its minisign signature (and Sigstore, on releases built by GitHub Actions), and the key pinned in the binary. How to
   check a download yourself: [Verify](README.md#verify).
 
 ## Not vulnerabilities
